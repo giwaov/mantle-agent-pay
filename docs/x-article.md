@@ -131,7 +131,7 @@ This isn't a slide deck.
 I built the full protocol:
 ✅ AgentRegistry.sol — reputation + MNT staking + slashing
 ✅ AgentEscrow.sol — dual-token escrow (MNT + mETH) + AI oracle settlement
-✅ Full test suite — 8 tests covering the complete lifecycle
+✅ Full test suite — 10 tests covering the complete lifecycle
 ✅ Hardhat config for Mantle mainnet + testnet deployment
 
 Open source: github.com/giwaov/mantle-agent-pay
@@ -170,4 +170,4 @@ Repo: github.com/giwaov/mantle-agent-pay
 - **Tag**: @Mantle_Official in tweets 1 and 11
 - **Hashtags**: #WhenAIMeetsMantle #MantleSquad on final tweet
 - **Form**: Fill out the participation form after posting (link from the bounty page)
-- **Repo link**: Update github.com/giwaov/mantle-agent-pay after pushing
+- **Repo link**: https://github.com/giwaov/mantle-agent-pay (live)
