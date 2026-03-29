@@ -1,0 +1,20 @@
+{
+  "name": "mantle-agent-pay",
+  "version": "1.0.0",
+  "description": "Autonomous AI Agent Commerce Protocol on Mantle — trustless escrow, reputation, and settlement for agent-to-agent transactions",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:testnet": "hardhat run scripts/deploy.js --network mantleTestnet",
+    "deploy:mainnet": "hardhat run scripts/deploy.js --network mantleMainnet",
+    "verify": "hardhat verify --network mantleMainnet"
+  },
+  "keywords": ["mantle", "ai-agents", "escrow", "defi", "web3", "meth"],
+  "author": "giwaov",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.22.0",
+    "dotenv": "^16.4.0"
+  }
+}
