@@ -4,7 +4,7 @@ pragma solidity ^0.8.20;
 import "./interfaces/IAgentRegistry.sol";
 
 /// @title AgentRegistry
-/// @author MantleAgentPay
+/// @author MantleNexus
 /// @notice On-chain identity and reputation system for AI agents on Mantle
 /// @dev Agents stake MNT as collateral — slashable on failed tasks, earns trust over time
 contract AgentRegistry is IAgentRegistry {

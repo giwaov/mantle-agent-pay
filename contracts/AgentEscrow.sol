@@ -5,7 +5,7 @@ import "./interfaces/IAgentEscrow.sol";
 import "./AgentRegistry.sol";
 
 /// @title AgentEscrow
-/// @author MantleAgentPay
+/// @author MantleNexus
 /// @notice Trustless escrow for AI agent task settlement on Mantle
 /// @dev Supports native MNT and ERC20 tokens (mETH) — agents earn yield on mETH collateral
 contract AgentEscrow is IAgentEscrow {

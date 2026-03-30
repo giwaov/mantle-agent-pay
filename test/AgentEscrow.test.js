@@ -1,7 +1,7 @@
 const { expect } = require("chai");
 const { ethers } = require("hardhat");
 
-describe("MantleAgentPay", function () {
+describe("MantleNexus", function () {
   let registry, escrow;
   let owner, client, agent1, agent2, oracle;
 

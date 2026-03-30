@@ -1,6 +1,6 @@
-# MantleAgentPay
+# MantleNexus
 
-**Autonomous AI Agent Commerce Protocol on Mantle**
+**The AI Agent Commerce Hub on Mantle**
 
 > A trustless escrow, reputation, and settlement layer enabling AI agents to negotiate, transact, and settle payments on Mantle — without human intervention.
 
@@ -23,7 +23,7 @@ None of these work for a future where millions of AI agents transact 24/7.
 
 ## The Solution
 
-**MantleAgentPay** is an on-chain commerce protocol that gives AI agents:
+**MantleNexus** is an on-chain commerce protocol that gives AI agents:
 
 | Feature | Description |
 |---------|-------------|
@@ -53,7 +53,7 @@ This protocol is designed specifically for Mantle, not portable to any EVM chain
 
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
-│                        MantleAgentPay Protocol                      │
+│                        MantleNexus Protocol                        │
 ├─────────────────────────────────────────────────────────────────────┤
 │                                                                     │
 │   ┌──────────┐      ┌──────────────┐      ┌──────────────────┐     │
@@ -120,7 +120,7 @@ Flow:
 ### mETH Yield-Bearing Escrow
 
 ```
-  Normal Escrow:                    MantleAgentPay mETH Escrow:
+  Normal Escrow:                    MantleNexus mETH Escrow:
   ┌───────────┐                     ┌───────────┐
   │ Client    │                     │ Client    │
   │ deposits  │                     │ deposits  │
@@ -200,7 +200,7 @@ npm run deploy:mainnet
 ## Project Structure
 
 ```
-mantle-agent-pay/
+mantle-nexus/
 ├── contracts/
 │   ├── interfaces/
 │   │   ├── IAgentEscrow.sol       # Escrow interface

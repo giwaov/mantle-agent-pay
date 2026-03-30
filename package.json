@@ -1,5 +1,5 @@
 {
-  "name": "mantle-agent-pay",
+  "name": "mantle-nexus",
   "version": "1.0.0",
   "description": "Autonomous AI Agent Commerce Protocol on Mantle — trustless escrow, reputation, and settlement for agent-to-agent transactions",
   "scripts": {
